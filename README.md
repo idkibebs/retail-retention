@@ -91,7 +91,10 @@ retail-retention/
 │   ├── model.py               #   pipelines, evaluation, CLV
 │   └── plots.py               #   figure helpers
 ├── scripts/                   # numbered, runnable pipeline (00 → 04)
-│   └── run_all.py             #   one command to run everything
+│   ├── run_all.py             #   one command to run everything
+│   └── demo_predict.py        #   live scoring demo
+├── app/
+│   └── streamlit_app.py       # interactive dashboard + live scorer
 ├── notebooks/
 │   └── 01_walkthrough.ipynb   # executed narrative tour
 ├── tests/                     # pytest suite (data, cleaning, features, model)
@@ -122,6 +125,35 @@ Outputs land in `data/processed/` (tables, metrics, the pickled model) and
 `make test`, and `make synthetic` wrap the same commands.
 
 > **Windows note:** everything above is plain `python …`; no `make` required.
+
+## Live interactive demo
+
+An interactive Streamlit dashboard turns the model into something you can *use*:
+KPIs, the revenue trend, RFM segment mix, a cohort-retention heatmap, a
+top-customers-by-predicted-value table, and a **live scorer** — move the sliders
+for a customer's recency / frequency / spend and watch the repeat-purchase
+probability and predicted value update in real time.
+
+```bash
+pip install -e ".[app]"
+python scripts/run_all.py --source auto     # produce data + trained model first
+streamlit run app/streamlit_app.py          # open http://localhost:8501
+```
+
+Two headless demos are included for a quick look without a browser:
+
+```bash
+python scripts/demo_predict.py   # score three customer archetypes from the trained model
+python scripts/demo_app.py       # run the whole app end-to-end and drive the scorer
+```
+
+Sample live-scoring output:
+
+```
+Loyal (recency 7d, 25 orders, £6000)   -> P(repeat)= 94%   value=£225
+Average (recency 60d, 6 orders, £900)  -> P(repeat)= 66%   value=£99
+At risk (recency 300d, 2 orders, £120) -> P(repeat)= 27%   value=£16
+```
 
 ## Design notes
 

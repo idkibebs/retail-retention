@@ -7,6 +7,9 @@ seaborn>=0.12
 scipy>=1.10
 openpyxl>=3.1
 
+# Interactive dashboard (optional)
+streamlit>=1.30
+
 # Dev / notebooks (optional)
 pytest>=7.0
 jupyter>=1.0

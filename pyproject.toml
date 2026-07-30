@@ -22,6 +22,7 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = ["pytest>=7.0", "jupyter>=1.0"]
+app = ["streamlit>=1.30"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
