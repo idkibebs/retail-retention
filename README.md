@@ -3,7 +3,7 @@
 **An end-to-end analytics project: from a raw online-retail transaction log to a
 leak-free repeat-purchase model and a ranked list of customers to retain.**
 
-![CI](https://github.com/USERNAME/retail-retention/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/idkibebs/retail-retention/actions/workflows/ci.yml/badge.svg)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 
