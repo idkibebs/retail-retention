@@ -1,0 +1,7 @@
+# Normalize line endings: text files use LF in the repo.
+* text=auto eol=lf
+
+# Treat these as binary (no EOL conversion, no diff noise).
+*.png binary
+*.pkl binary
+*.ipynb -text
