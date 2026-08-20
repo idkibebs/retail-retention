@@ -13,3 +13,7 @@ streamlit>=1.30
 # Dev / notebooks (optional)
 pytest>=7.0
 jupyter>=1.0
+
+# Install this project's package (src/retail_retention) so the app & scripts
+# import cleanly on Streamlit Cloud and fresh checkouts.
+-e .

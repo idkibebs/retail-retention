@@ -6,6 +6,9 @@ leak-free repeat-purchase model and a ranked list of customers to retain.**
 ![CI](https://github.com/idkibebs/retail-retention/actions/workflows/ci.yml/badge.svg)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
+[![Live demo](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://retail-retention-kevin.streamlit.app)
+
+🔗 **[Try the live dashboard](https://retail-retention-kevin.streamlit.app)** — explore segments and cohorts, and score a customer's repeat-purchase probability in real time.
 
 > Built on the [UCI *Online Retail II*](https://archive.ics.uci.edu/dataset/502/online+retail+ii)
 > dataset (≈1.07M transactions from a UK online retailer, 2009–2011). The whole
