@@ -19,12 +19,15 @@ leak-free repeat-purchase model and a ranked list of customers to retain.**
 
 ## TL;DR — what this shows
 
-A hiring manager can read this in 30 seconds:
+**1,473 customers — 25% of the base — drive £12.0M of £17.4M in revenue (69%).**
+This project finds them, predicts who will buy again in the next 90 days, and
+ranks who is worth spending retention budget on.
 
 - **Clean data engineering:** 1,067,371 raw line items → **779,425** trustworthy
   ones (73% retained), with every removed row *counted and explained*.
-- **Segmentation:** RFM scoring places customers into behavioural segments —
-  **1,473 "Champions" (25% of customers) drive £12.0M of £17.4M revenue (69%)**.
+- **Segmentation:** RFM scoring sorts customers into behavioural segments —
+  Champions, Loyal, Needs Attention, At Risk, Hibernating — so the revenue
+  concentration above is something you can act on, not just observe.
 - **A model with a defensible design:** predict whether a customer buys again in
   the next 90 days using *only* history before a cutoff date — a **time-aware,
   leak-free** setup. Best model **ROC-AUC 0.81 / PR-AUC 0.77**, well calibrated.
